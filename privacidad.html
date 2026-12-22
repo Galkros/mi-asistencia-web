@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Política de privacidad de Mi Asistencia.">
+
+    <title>Política de privacidad | Mi Asistencia</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <nav class="navegacion contenedor">
+
+            <a href="index.html" class="marca">
+
+                <span class="logo">MA</span>
+
+                <span>Mi Asistencia</span>
+
+            </a>
+
+            <div class="menu">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="privacidad.html">Privacidad</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="contenedor">
+
+        <article class="documento-privacidad">
+
+            <span class="etiqueta">
+                SEGURIDAD Y TRANSPARENCIA
+            </span>
+
+            <h1>Política de privacidad</h1>
+
+            <p>
+                Última actualización: 22 de diciembre de 2026.
+            </p>
+
+
+            <h2>1. Información general</h2>
+
+            <p>
+                Mi Asistencia es un proyecto independiente
+                de gestión de asistencia laboral desarrollado
+                por Cristian Galdames.
+            </p>
+
+            <p>
+                Su objetivo es facilitar el registro de
+                jornadas laborales, marcaciones, horas
+                extraordinarias, permisos y evidencias
+                fotográficas.
+            </p>
+
+            <p>
+                Actualmente, la aplicación se encuentra
+                en desarrollo y funciona de manera local.
+                La versión multiusuario todavía no está
+                disponible.
+            </p>
+
+
+            <h2>2. Información que utiliza la aplicación</h2>
+
+            <p>
+                Según las funcionalidades utilizadas,
+                Mi Asistencia puede procesar:
+            </p>
+
+            <ul>
+
+                <li>Nombre del usuario.</li>
+
+                <li>Dirección de correo electrónico.</li>
+
+                <li>Fechas y horarios de entrada y salida.</li>
+
+                <li>Registros de asistencia laboral.</li>
+
+                <li>Horas extraordinarias.</li>
+
+                <li>Permisos, vacaciones y justificaciones.</li>
+
+                <li>Evidencias fotográficas proporcionadas
+                    por el usuario.</li>
+
+                <li>Identificadores de correos utilizados
+                    para evitar registros duplicados.</li>
+
+            </ul>
+
+
+            <h2>3. Integración con Gmail</h2>
+
+            <p>
+                Mi Asistencia utiliza la API de Gmail
+                mediante el sistema de autorización
+                OAuth 2.0 de Google.
+            </p>
+
+            <p>
+                La aplicación solicita el permiso:
+            </p>
+
+            <p>
+                <strong>
+                    https://www.googleapis.com/auth/gmail.readonly
+                </strong>
+            </p>
+
+            <p>
+                Este permiso permite consultar correos
+                electrónicos sin modificarlos.
+            </p>
+
+            <p>
+                Aunque el permiso permite leer el buzón,
+                la aplicación está diseñada para buscar
+                correos relacionados con las marcaciones
+                de asistencia laboral.
+            </p>
+
+            <p>
+                La información extraída se utiliza para:
+            </p>
+
+            <ul>
+
+                <li>Identificar marcaciones de entrada
+                    y salida.</li>
+
+                <li>Registrar fechas y horarios laborales.</li>
+
+                <li>Calcular jornadas y horas extraordinarias.</li>
+
+                <li>Evitar registros duplicados.</li>
+
+                <li>Actualizar el calendario de asistencia.</li>
+
+            </ul>
+
+            <p>
+                Mi Asistencia no solicita permisos para
+                enviar, modificar ni eliminar correos
+                electrónicos.
+            </p>
+
+            <p>
+                La aplicación no necesita conocer ni
+                almacenar la contraseña de Google
+                del usuario.
+            </p>
+
+
+            <h2>4. Uso limitado de los datos de Google</h2>
+
+            <p>
+                El uso y la transferencia a cualquier
+                otra aplicación de la información recibida
+                desde las API de Google se ajustarán a la
+                Política de Datos de Usuario de los
+                Servicios de API de Google, incluidos
+                los requisitos de Uso Limitado.
+            </p>
+
+            <p>
+
+                <a href="https://developers.google.com/terms/api-services-user-data-policy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Consultar la Política de Datos
+                    de Usuario de Google.
+
+                </a>
+
+            </p>
+
+            <p>
+                Los datos obtenidos desde Gmail no se
+                utilizarán para publicidad personalizada,
+                comercialización de información ni
+                entrenamiento de modelos generales
+                de inteligencia artificial.
+            </p>
+
+
+            <h2>5. Almacenamiento de información</h2>
+
+            <p>
+                En su versión actual, Mi Asistencia
+                almacena los registros laborales en
+                una base de datos local SQLite.
+            </p>
+
+            <p>
+                Las fotografías se almacenan en carpetas
+                locales de la aplicación.
+            </p>
+
+            <p>
+                Los archivos de autorización de Google
+                se conservan localmente y no deben
+                publicarse en repositorios públicos.
+            </p>
+
+            <p>
+                Esta página informativa no contiene
+                registros laborales, fotografías privadas,
+                credenciales ni tokens de autorización.
+            </p>
+
+
+            <h2>6. Acceso de administradores y supervisores</h2>
+
+            <p>
+                En futuras versiones, Mi Asistencia
+                podrá incorporar diferentes roles
+                de usuario:
+            </p>
+
+            <ul>
+
+                <li>Trabajador.</li>
+
+                <li>Supervisor.</li>
+
+                <li>Administrador.</li>
+
+            </ul>
+
+            <p>
+                Los supervisores y administradores
+                podrán consultar únicamente los
+                registros laborales para los que
+                dispongan de autorización y una
+                finalidad legítima.
+            </p>
+
+            <p>
+                Estos roles no deberán proporcionar
+                acceso directo a contraseñas,
+                buzones personales de Gmail ni
+                tokens de autorización.
+            </p>
+
+            <p>
+                Antes de habilitar estas funcionalidades,
+                se implementarán controles de acceso,
+                separación de datos entre usuarios
+                y registros de auditoría.
+            </p>
+
+            <p>
+                Estas funcionalidades todavía no
+                se encuentran disponibles.
+            </p>
+
+
+            <h2>7. Compartición de información</h2>
+
+            <p>
+                Mi Asistencia no vende ni comercializa
+                la información personal o laboral.
+            </p>
+
+            <p>
+                En la versión actual no se comparten
+                registros laborales con otros usuarios
+                mediante la aplicación.
+            </p>
+
+            <p>
+                Cualquier futura funcionalidad de
+                compartición estará sujeta a los permisos
+                correspondientes, la normativa aplicable
+                y los requisitos de Google.
+            </p>
+
+
+            <h2>8. Seguridad de la información</h2>
+
+            <p>
+                La versión actual utiliza la autorización
+                de Google, permisos de solo lectura
+                y almacenamiento local.
+            </p>
+
+            <p>
+                Se recomienda proteger el acceso al
+                computador, mantener respaldos seguros
+                y evitar compartir archivos que
+                contengan información privada.
+            </p>
+
+            <p>
+                Antes de publicar una versión multiusuario,
+                se incorporarán medidas adicionales
+                de autenticación, cifrado, autorización
+                y protección de datos.
+            </p>
+
+
+            <h2>9. Revocación del acceso a Gmail</h2>
+
+            <p>
+                El usuario puede revocar la autorización
+                concedida a Mi Asistencia desde la
+                configuración de su cuenta de Google.
+            </p>
+
+            <p>
+
+                <a href="https://myaccount.google.com/connections"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Administrar conexiones de Google.
+
+                </a>
+
+            </p>
+
+            <p>
+                Al revocar la autorización, la aplicación
+                dejará de importar nuevas marcaciones
+                desde Gmail.
+            </p>
+
+            <p>
+                Los registros previamente importados
+                permanecerán almacenados hasta que
+                sean eliminados por separado.
+            </p>
+
+
+            <h2>10. Conservación y eliminación de datos</h2>
+
+            <p>
+                Actualmente, los registros se conservan
+                localmente hasta que el usuario decide
+                eliminarlos.
+            </p>
+
+            <p>
+                El usuario puede solicitar asistencia
+                para eliminar sus registros, fotografías,
+                archivos de autorización y respaldos.
+            </p>
+
+            <p>
+                Las futuras versiones incorporarán
+                mecanismos de eliminación de cuentas
+                y gestión de datos personales.
+            </p>
+
+
+            <h2>11. Cambios en esta política</h2>
+
+            <p>
+                Esta política podrá actualizarse a medida
+                que se incorporen nuevas funcionalidades.
+            </p>
+
+            <p>
+                Los cambios relevantes relacionados con
+                el tratamiento de información personal
+                deberán comunicarse antes de habilitar
+                las nuevas funcionalidades.
+            </p>
+
+
+            <h2>12. Contacto</h2>
+
+            <p>
+                Para consultas relacionadas con la
+                privacidad, el tratamiento de datos
+                o el funcionamiento de Mi Asistencia,
+                puedes contactar al desarrollador.
+            </p>
+
+            <p>
+
+                <strong>Desarrollador:</strong>
+                Cristian Galdames.
+
+            </p>
+
+            <p>
+
+                <strong>Correo electrónico:</strong>
+
+                <a href="mailto:cristiangaldamescampos@gmail.com">
+                    cristiangaldamescampos@gmail.com
+                </a>
+
+            </p>
+
+            <p>
+                Chile.
+            </p>
+
+            <a href="index.html"
+               class="boton boton-principal">
+
+                Volver al inicio
+
+            </a>
+
+        </article>
+
+    </main>
+
+
+    <footer class="pie-pagina">
+
+        <div class="derechos">
+
+            © 2026 Mi Asistencia.
+            Todos los derechos reservados.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
